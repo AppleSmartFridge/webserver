@@ -34,7 +34,13 @@
       "color": "#0c2450"
     }
   ],
-  "menuLinks": [],
+  "menuLinks": [
+    {
+      "name": "Moonlight",
+      "icon": "sports_esports",
+      "url": "https://108.85.59.49/moonlight/"
+    }
+  ],
   "servers": [
     "https://108.85.59.49"
   ],

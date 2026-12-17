@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<title>Moonlight</title>
+<!--
+  Launcher for the browser Moonlight client (moonlight-web-stream on CT 104),
+  served by Caddy on the home IP like Jellyfin. It is a redirect, not an embed:
+  moonlight-web keeps its login in a cookie, which browsers block in a
+  cross-site iframe, and an iframe would also lose fullscreen and pointer lock.
+-->
+<meta http-equiv="refresh" content="0; url=https://108.85.59.49/moonlight/">
+<style>
+  html { background: #101010; color: rgba(255,255,255,.8); font: 16px/1.5 system-ui, sans-serif; }
+  body { display: grid; place-items: center; min-height: 100vh; margin: 0; }
+  a { color: #00a4dc; }
+</style>
+</head>
+<body>
+<p>Opening Moonlight&hellip; <a href="https://108.85.59.49/moonlight/">Continue</a></p>
+<script>location.replace("https://108.85.59.49/moonlight/");</script>
+</body>
+</html>
